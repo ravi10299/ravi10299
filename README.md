@@ -43,23 +43,60 @@
   <img src="https://img.shields.io/badge/Open%20To-Collaboration-00C853?style=for-the-badge&labelColor=101827" />
 </p>
 
-<table align="center">
-<tr>
-<td>
+<!-- ===================== PROJECTS ===================== -->
 
-```yaml
-👨‍💻 role:        Senior Systems Engineer @ Infosys Limited
-🏢 previous:     Full Stack Java Developer @ Hindsol Software
-🔭 working_on:   Enterprise Java applications
-🌱 learning:     System design & advanced DSA
-⚡ strengths:    REST APIs, Spring Security, SQL tuning
-🎯 goal:         Scalable backend engineering
-📫 reach_me:     ravi.verma10299@gmail.com
-```
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🛒 BuyNest</h3>
+<p align="center"><b>E-Commerce Application</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Angular-21-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular%20Material-3F51B5?style=flat-square&logo=angular&logoColor=white" />
+</p>
+
+- 🛍️ Product browsing
+- 🧺 Shopping cart
+- 🔐 Authentication workflows
+- 📱 Responsive interface
+
+<p align="center">
+  <a href="https://github.com/ravi10299/BuyNest"><img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=101827" /></a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🧾 Store Billing Software</h3>
+<p align="center"><b>Billing & Inventory System</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+</p>
+
+- 📦 Inventory & stock management
+- 💳 Billing system
+- 🧾 Invoice generation
+- 🏷️ Discount management
+
+<p align="center">
+  <a href="https://github.com/ravi10299/Store-Billing-Software"><img src="https://img.shields.io/badge/VIEW%20PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white&labelColor=101827" /></a>
+</p>
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <a href="https://my-portfolio-five-eosin-43.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-My%20Portfolio-00D4FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=101827" /></a>
+</p>
 
 <!-- ===================== TECH STACK ===================== -->
 
@@ -116,61 +153,6 @@ timeline
 
 </details>
 
-<!-- ===================== PROJECTS ===================== -->
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🛒 BuyNest</h3>
-<p align="center"><b>E-Commerce Application</b></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Angular-21-DD0031?style=flat-square&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Angular%20Material-3F51B5?style=flat-square&logo=angular&logoColor=white" />
-</p>
-
-- 🛍️ Product browsing
-- 🧺 Shopping cart
-- 🔐 Authentication workflows
-- 📱 Responsive interface
-
-<p align="center">
-  <a href="https://github.com/ravi10299/BuyNest"><img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=101827" /></a>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🧾 Store Billing Software</h3>
-<p align="center"><b>Billing & Inventory System</b></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-</p>
-
-- 📦 Inventory & stock management
-- 💳 Billing system
-- 🧾 Invoice generation
-- 🏷️ Discount management
-
-<p align="center">
-  <a href="https://github.com/ravi10299/Store-Billing-Software"><img src="https://img.shields.io/badge/VIEW%20PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white&labelColor=101827" /></a>
-</p>
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://my-portfolio-five-eosin-43.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-My%20Portfolio-00D4FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=101827" /></a>
-</p>
-
 <!-- ===================== PROBLEM SOLVING ===================== -->
 
 <h2 align="center">🧠 PROBLEM SOLVING</h2>
@@ -183,11 +165,6 @@ timeline
   <sub>Arrays • Strings • Collections • HashMap • Sorting • Searching • Recursion</sub>
 </p>
 
-<p align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-  <a href="https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
-  <a href="https://www.hackerrank.com/profile/YOUR_HACKERRANK_USERNAME"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
-</p>
 
 <!-- ===================== ANALYTICS ===================== -->
 
@@ -202,15 +179,9 @@ timeline
   <img width="75%" src="https://streak-stats.demolab.com?user=ravi10299&theme=tokyonight&hide_border=true&background=0D1117" />
 </p>
 
-<p align="center">
-  <img width="90%" src="https://github-profile-trophy.vercel.app/?username=ravi10299&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=7" />
-</p>
 
 <h3 align="center">📈 Contribution Activity</h3>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravi10299&bg_color=0d1117&color=00d4ff&line=7b2ff7&point=ffffff&area=true&hide_border=true&cache_seconds=21600" width="100%" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ravi10299/ravi10299/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%" />
@@ -220,13 +191,7 @@ timeline
 
 <h2 align="center">🎯 WHAT I'M WORKING TOWARDS</h2>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=7B2FF7&center=true&vCenter=true&width=750&lines=Mastering+Java+Backend+Engineering;Building+Scalable+Enterprise+Applications;Improving+Data+Structures+%26+Algorithms;Learning+System+Design;Learning+Something+New+Every+Day" />
-</p>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+<p align="center">Deepening my Java backend skills &bull; Learning system design &bull; Practising data structures and algorithms &bull; Building scalable applications</p>
 
 <!-- ===================== CONNECT ===================== -->
 
